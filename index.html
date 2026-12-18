@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mentalism Mastery Academy — Complete Beginner to Advanced Course</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="brand">
+          <span class="brand-icon">◈</span>
+          <div>
+            <h1>Mentalism Academy</h1>
+            <p class="subtitle">Beginner → Mastery</p>
+          </div>
+        </div>
+        <button class="icon-btn mobile-close" id="closeSidebarBtn" aria-label="Close menu">✕</button>
+      </div>
+
+      <div class="progress-card">
+        <div class="progress-top">
+          <span>Rank: <strong id="rankBadge" style="color:var(--gold);">Novice</strong></span>
+          <span id="progressPercent">0%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+        </div>
+        <p class="progress-sub" id="progressCount">0 of 0 lessons completed</p>
+      </div>
+
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search lessons, routines, terms..." autocomplete="off" />
+      </div>
+
+      <nav class="nav-tree" id="navTree"></nav>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main-area">
+      <header class="topbar">
+        <button class="icon-btn mobile-menu-btn" id="openSidebarBtn" aria-label="Open menu">☰</button>
+        <div class="breadcrumb" id="breadcrumb">Dashboard</div>
+        <div class="topbar-actions">
+          <span class="badge badge-advanced" id="streakPill" style="display:inline-flex;align-items:center;gap:4px;">🔥 1 Day</span>
+          <button class="btn btn-ghost" id="timerBtn" title="20-Minute Rehearsal Timer">⏱ 20:00</button>
+          <button class="btn btn-ghost" id="btnDashboard">🏠 Home</button>
+          <button class="btn btn-ghost" id="btnRoadmap">🗺 Roadmap</button>
+          <button class="btn btn-ghost" id="btnTrainers">🎮 Practice</button>
+          <button class="btn btn-ghost" id="btnShowKit">🎭 Show Kit</button>
+          <button class="btn btn-ghost" id="btnGlossary">📖 Reference</button>
+          <button class="btn btn-primary" id="btnQuiz">⚡ Quiz</button>
+        </div>
+      </header>
+
+      <main class="content-container" id="contentContainer"></main>
+    </div>
+  </div>
+
+  <script src="course-data.js"></script>
+  <script src="visuals.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
